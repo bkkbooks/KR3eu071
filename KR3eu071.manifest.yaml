@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR3eu071_000.yaml, hash: 'sha256:35c83051d867671c90effdaee20cc9b567b34e6d3b2a74cc81e4b2eab28c4781'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3eu071_000.markers.yaml, hash: 'sha256:8285c103b6d58e12dc3509a258b488409d90a63bddceb6a14d0c9e7d36db53e3'}
-  - {seq: 1, role: markers, filename: assets/KR3eu071_001.markers.yaml, hash: 'sha256:88dcd60b7cb74edc6194adb9b34bdf681ba31939ef03c85e2368b86db9e78279'}
-  - {seq: 2, role: markers, filename: assets/KR3eu071_002.markers.yaml, hash: 'sha256:32bb9ef2e0a26e799f4bb8c0dcf0f9a78efe11b0ff4f7dc7225539e3013e357e'}
+  - {seq: 1, role: markers, filename: assets/KR3eu071_001.markers.yaml, hash: 'sha256:ad17f02e46c432e398cfa11f0cf0dabfdafa9147e87e47aa6a1968e5656cf336'}
+  - {seq: 2, role: markers, filename: assets/KR3eu071_002.markers.yaml, hash: 'sha256:8ad11d0d51204195651a8fcf5fff8fb840ddf4c12113344aa75308b68dca233c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -436,7 +436,7 @@ table_of_contents:
   label: 題叢桂偶記後
   type: section
   level: 1
-hash: sha256:333a01c1984973b2c3e2b73c824792417af25bdfa5ca26c23438dce94654981e
+hash: sha256:2da0a532d7c839d6334e51909c2e030d7d029dfe94cd2dfcabd089ed68952dbd
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
